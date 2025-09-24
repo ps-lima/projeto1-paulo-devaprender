@@ -1,2 +1,2 @@
-Olá meu nome é Paulo
+Olá meu nome é Paulo Lima
 Tenho 46 anos e preciso aprender python para automatizar tarefas 
